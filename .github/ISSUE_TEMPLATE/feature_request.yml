@@ -1,0 +1,52 @@
+name: Feature Request
+description: Suggest a new feature or improvement
+title: "[Feature] "
+labels: ["feature-request"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What would you like?
+      description: Describe the feature or improvement.
+      placeholder: "I'd love to be able to..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-case
+    attributes:
+      label: What problem does this solve?
+      description: Help us understand the context.
+      placeholder: "Currently I have to manually..."
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: How important is this to you?
+      options:
+        - Nice to have
+        - Important — I work around it today
+        - Critical — blocking my workflow
+
+  - type: dropdown
+    id: would-pay
+    attributes:
+      label: Would you pay for this feature?
+      description: This helps us prioritize. Be honest!
+      options:
+        - "Yes — I'd upgrade to Pro/Business for this"
+        - "Maybe — depends on implementation"
+        - "No — I expect this in the free tier"
+        - "I'm already a paying customer"
+
+  - type: input
+    id: plan
+    attributes:
+      label: Current plan
+      placeholder: "Free / Pro / Business"
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives you've considered
+      description: Have you tried other tools or workarounds?

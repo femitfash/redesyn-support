@@ -1,0 +1,63 @@
+name: Bug Report
+description: Report a bug or issue with Redesyn
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the bug clearly.
+      placeholder: "When I tried to edit a page, the copilot..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      placeholder: "I expected the heading color to change without affecting other sections."
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open a page in the block editor
+        2. Open Copilot panel
+        3. Type "change heading color to red"
+        4. Approve the action
+
+  - type: input
+    id: wp-version
+    attributes:
+      label: WordPress version
+      placeholder: "6.9"
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Redesyn plugin version
+      placeholder: "1.1.0"
+
+  - type: dropdown
+    id: llm-provider
+    attributes:
+      label: LLM Provider
+      options:
+        - Anthropic Claude
+        - OpenAI GPT
+        - Google Gemini
+
+  - type: textarea
+    id: console-errors
+    attributes:
+      label: Browser console errors (if any)
+      description: Open browser DevTools (F12) → Console tab, paste any red errors.
+      render: shell
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Drag and drop screenshots here if helpful.
